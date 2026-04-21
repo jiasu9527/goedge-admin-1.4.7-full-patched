@@ -2,6 +2,23 @@
 
 这个仓库发布的是 `edge-admin-1.4.7-full-amd64-patched`，适合 **新机器首次安装**。
 
+## 先看你该用哪个仓库
+
+- **新机器首次安装**：用当前仓库 `goedge-admin-1.4.7-full-patched`
+- **已安装 1.4.7 的机器只打补丁**：用 `goedge-admin-1.4.7-patched`
+
+覆盖升级仓库地址：
+
+- [https://github.com/jiasu9527/goedge-admin-1.4.7-patched](https://github.com/jiasu9527/goedge-admin-1.4.7-patched)
+
+## 一键安装命令
+
+适用于新机器首次安装：
+
+```bash
+curl -fsSL -o /tmp/edge-admin-1.4.7-full-amd64-patched.tar.gz https://github.com/jiasu9527/goedge-admin-1.4.7-full-patched/releases/download/v1.4.7-full-patched/edge-admin-1.4.7-full-amd64-patched.tar.gz && cd /tmp && rm -rf edge-admin-1.4.7-full-amd64-patched && tar -xzf edge-admin-1.4.7-full-amd64-patched.tar.gz && cd edge-admin-1.4.7-full-amd64-patched && chmod +x install-edge-admin-full.sh && sudo ./install-edge-admin-full.sh
+```
+
 ## 1. 前提
 
 - Linux `x86_64 / amd64`

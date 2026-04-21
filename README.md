@@ -14,6 +14,32 @@
 
 用途是给 **全新机器首次安装** `GoEdge Admin 1.4.7 amd64`，同时保留当前补丁版的二进制、前端模板和商业授权缓存。
 
+## 为什么会有两个 1.4.7 仓库
+
+现在有两个仓库，作用不一样：
+
+- `goedge-admin-1.4.7-full-patched`：**完整安装版**，给 **新机器首次安装**
+- `goedge-admin-1.4.7-patched`：**覆盖升级版**，给 **已经安装好 1.4.7** 的机器替换补丁
+
+如果你是新机器，直接用当前这个仓库。
+
+如果你只是给现有 1.4.7 机器打补丁，用另一个仓库：
+
+- [https://github.com/jiasu9527/goedge-admin-1.4.7-patched](https://github.com/jiasu9527/goedge-admin-1.4.7-patched)
+
+## 一键安装命令
+
+适用场景：
+
+- 新机器首次安装
+- 想直接从 GitHub Release 下载完整安装包
+
+命令：
+
+```bash
+curl -fsSL -o /tmp/edge-admin-1.4.7-full-amd64-patched.tar.gz https://github.com/jiasu9527/goedge-admin-1.4.7-full-patched/releases/download/v1.4.7-full-patched/edge-admin-1.4.7-full-amd64-patched.tar.gz && cd /tmp && rm -rf edge-admin-1.4.7-full-amd64-patched && tar -xzf edge-admin-1.4.7-full-amd64-patched.tar.gz && cd edge-admin-1.4.7-full-amd64-patched && chmod +x install-edge-admin-full.sh && sudo ./install-edge-admin-full.sh
+```
+
 ## 目录结构
 
 - `release/edge-admin-1.4.7-full-amd64-patched/`：完整安装发布目录
